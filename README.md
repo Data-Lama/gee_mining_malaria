@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/code-Earth%20Engine%20JavaScript-000000?style=flat-square" alt="code: Earth Engine JavaScript">
 </p>
 
-Google Earth Engine scripts that map gold-mining areas from satellite imagery, written for the malaria work. `trainingSVM/` trains a support vector machine classifier; `modelFunctions/`, `projectFunctions/` and `projectConstants/` hold the model, the helper functions and the project settings.
+Google Earth Engine scripts that map gold-mining areas from satellite imagery, written for the malaria work. `trainingSVM/` trains a support vector machine classifier; `modelFunctions/`, `projectFunctions/` and `projectConstants/` hold the model, the helper functions and the project settings. Part of the group's work on the conditions under which malaria parasites evolve resistance to antimalarial drugs, where illegal mining is one of the drivers of human movement and forest loss.
 
 # Gold mining detection algorithm
 Original scripts can be found on the Google Earth Engine computing platform and can be run from there. 
@@ -21,7 +21,7 @@ No paper has been published from this code yet. Related work by the same team:
 
 ---
 
-Data-Lama: Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)), Andrea Parra ([@ap3rg](https://github.com/ap3rg)) and Alejandro Feged-Rivadeneira ([@alejandrofeged](https://github.com/alejandrofeged)), with contributions from [@ChaosDonkey06](https://github.com/ChaosDonkey06) and [@samueltof](https://github.com/samueltof).
+Data-Lama is Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)) and Andrea Parra ([@ap3rg](https://github.com/ap3rg)), with contributions from [@ChaosDonkey06](https://github.com/ChaosDonkey06) and [@samueltof](https://github.com/samueltof). The research projects behind this code were led by Alejandro Feged-Rivadeneira ([@alejandrofeged](https://github.com/alejandrofeged)) as principal investigator; he brought Felipe and Andrea onto them, and the three have worked together for years.
 
 <p><img src="https://raw.githubusercontent.com/alejandrofeged/alejandrofeged/main/assets/remolinos-banda.jpg" alt="" width="100%"></p>
 <p align="center">Part of <a href="https://github.com/Data-Lama">Data-Lama</a>, geographical intelligence pipelines.</p>
